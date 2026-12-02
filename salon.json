@@ -1,0 +1,24 @@
+{
+  "name": "Knip & Co",
+  "tagline": "Kapsalon in het centrum",
+  "address": "Voorbeeldstraat 1, Utrecht",
+  "brand": "#1d7f6e",
+  "brand_dark": "#3fc2a9",
+  "open": "09:00",
+  "close": "18:00",
+  "slot_minutes": 30,
+  "closed_weekdays": [0, 6],
+  "days_ahead": 10,
+  "services": [
+    {"id": "knip", "name": "Knippen", "minutes": 30, "price": 32},
+    {"id": "knipbaard", "name": "Knippen en baard trimmen", "minutes": 45, "price": 44},
+    {"id": "kleur", "name": "Kleuren", "minutes": 90, "price": 75},
+    {"id": "was", "name": "Wassen, knippen en föhnen", "minutes": 60, "price": 48},
+    {"id": "kind", "name": "Kinderen tot 12 jaar", "minutes": 20, "price": 22}
+  ],
+  "pros": [
+    {"id": "s", "name": "Sanne"},
+    {"id": "m", "name": "Mehmet"},
+    {"id": "l", "name": "Lotte"}
+  ]
+}
